@@ -1,0 +1,47 @@
+1
+00:00:00,000 --> 00:00:05,000
+Navigate to the Comparative Distribution Plot module for global credibility analysis.
+
+2
+00:00:05,000 --> 00:00:11,000
+This module co-projects training and prediction sets into a shared low-dimensional space.
+
+3
+00:00:11,000 --> 00:00:16,000
+Prerequisite: Ensure a training set projection exists from the Global Visualization module.
+
+4
+00:00:16,000 --> 00:00:24,000
+Step 1: Load the prediction dataset to compare against the training distribution.
+
+5
+00:00:24,000 --> 00:00:32,000
+The prediction set (blue) is co-projected onto the training set (green) within the same feature space.
+
+6
+00:00:32,000 --> 00:00:42,000
+Scenario A — High Risk: Large-scale spatial separation indicates the model operates in a fundamentally dissimilar feature space (out-of-distribution).
+
+7
+00:00:42,000 --> 00:00:52,000
+Scenario B — Hidden Risk: Even with apparent overlap, top candidates (red stars) may cluster at the feature-space periphery.
+
+8
+00:00:52,000 --> 00:01:00,000
+Switch to PCA for a macroscopic view based on global variance.
+
+9
+00:01:00,000 --> 00:01:08,000
+UMAP preserves both local and global topology for a balanced perspective.
+
+10
+00:01:08,000 --> 00:01:16,000
+t-SNE resolves fine-grained local clusters. Using all three methods provides a comprehensive multi-lens diagnostic.
+
+11
+00:01:16,000 --> 00:01:21,000
+Export the comparative distribution plot for your manuscript or report.
+
+12
+00:01:21,000 --> 00:01:29,000
+Global Credibility Analysis transforms the abstract challenge of defining a model's applicability domain into a straightforward, evidence-based visual task.

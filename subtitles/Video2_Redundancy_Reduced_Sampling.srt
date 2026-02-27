@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:05,000
+Navigate to the Redundancy-Reduced Sampling module.
+
+2
+00:00:05,000 --> 00:00:11,000
+The module interface: controls (left), visualization (center), and selected samples table (right).
+
+3
+00:00:11,000 --> 00:00:16,000
+Step 1: Specify the desired number of representative samples.
+
+4
+00:00:16,000 --> 00:00:28,000
+Step 2: Choose a sampling strategy. Cluster-based sampling partitions the space and selects centroids; Diversity sampling maximizes pairwise distances; Random sampling provides an unbiased baseline.
+
+5
+00:00:28,000 --> 00:00:31,000
+Execute cluster-based sampling to identify a representative core subset.
+
+6
+00:00:31,000 --> 00:00:41,000
+The selected core set (blue) is overlaid on the full dataset (grey). Note how the core preserves the topological structure of the original data.
+
+7
+00:00:41,000 --> 00:00:49,000
+The table on the right provides a detailed list of selected data points for inspection.
+
+8
+00:00:49,000 --> 00:00:59,000
+Compare: Diversity sampling selects structurally distinct samples by maximizing coverage.
+
+9
+00:00:59,000 --> 00:01:05,000
+Export the selected subset as a CSV file for downstream model training.
+
+10
+00:01:05,000 --> 00:01:11,000
+Redundancy-reduced sampling enables a >60% reduction in dataset size with negligible impact on predictive accuracy.

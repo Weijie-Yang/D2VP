@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:05,000
+Navigate to the Split-Violin Diagnosis module for feature-level credibility analysis.
+
+2
+00:00:05,000 --> 00:00:10,000
+This module compares feature distributions between a training set and a prediction set.
+
+3
+00:00:10,000 --> 00:00:18,000
+Step 1: Load the training dataset.
+
+4
+00:00:18,000 --> 00:00:26,000
+Step 2: Load the prediction (or test) dataset for comparison.
+
+5
+00:00:26,000 --> 00:00:31,000
+Step 3: Generate the feature-by-feature diagnostic report.
+
+6
+00:00:31,000 --> 00:00:41,000
+The platform generates split-violin plots for each feature. Training data (green, left) vs. Prediction data (blue, right).
+
+7
+00:00:41,000 --> 00:00:53,000
+Each subplot contrasts one feature's distribution. Embedded box plots indicate interquartile range and median.
+
+8
+00:00:53,000 --> 00:01:01,000
+The Wasserstein distance quantifies distributional divergence. A larger value indicates a more significant distributional shift.
+
+9
+00:01:01,000 --> 00:01:11,000
+Features with the highest Wasserstein distances (e.g., Al: 0.5411, Ni: 0.2795) indicate severe distributional mismatch — flagging high-risk extrapolation.
+
+10
+00:01:11,000 --> 00:01:19,000
+Feature-level diagnosis pinpoints exactly which features contribute most to out-of-distribution risk, enabling targeted assessment of model reliability.

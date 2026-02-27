@@ -1,0 +1,51 @@
+1
+00:00:00,000 --> 00:00:05,000
+Navigate to the Exploration-Based Sampling module.
+
+2
+00:00:05,000 --> 00:00:13,000
+The visualization reveals sparse regions ('data voids') in the feature space where the model may be unreliable.
+
+3
+00:00:13,000 --> 00:00:19,000
+Mode 1 — Automated: The platform uses Delaunay triangulation to detect the largest empty regions.
+
+4
+00:00:19,000 --> 00:00:22,000
+Run automated void detection.
+
+5
+00:00:22,000 --> 00:00:30,000
+Candidate points (red stars) are automatically proposed in the largest data voids.
+
+6
+00:00:30,000 --> 00:00:38,000
+Each candidate provides a concrete quantitative coordinate for a new experiment or simulation.
+
+7
+00:00:38,000 --> 00:00:43,000
+Mode 2 — Manual: Domain experts can select anchor points based on their intuition.
+
+8
+00:00:43,000 --> 00:00:53,000
+Step 1: Select three 'Anchor Points' that bound the target void on the plot.
+
+9
+00:00:53,000 --> 00:01:01,000
+Step 2: D2VP computes the barycenter of the anchors' high-dimensional feature vectors — the 'Theoretical Candidate'.
+
+10
+00:01:01,000 --> 00:01:07,000
+The resulting candidate provides a precise experimental target within the sparse region.
+
+11
+00:01:07,000 --> 00:01:13,000
+All proposed candidates are listed with their full feature vectors for export.
+
+12
+00:01:13,000 --> 00:01:18,000
+Export the recommended points to guide your next experimental campaign.
+
+13
+00:01:18,000 --> 00:01:26,000
+Exploration-based sampling translates visual insight into actionable experimental coordinates. Adding just 10% of targeted data can reduce model error by over 80%.

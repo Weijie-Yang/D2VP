@@ -1,0 +1,55 @@
+1
+00:00:00,000 --> 00:00:05,000
+Launching the D2VP platform
+
+2
+00:00:05,000 --> 00:00:13,000
+The Welcome page provides an overview of D2VP's three core capabilities: Diagnose, Visualize, and Sample.
+
+3
+00:00:13,000 --> 00:00:18,000
+Navigate to the Global Visualization module from the top navigation bar.
+
+4
+00:00:18,000 --> 00:00:21,000
+Step 1: Load a training dataset in CSV format.
+
+5
+00:00:21,000 --> 00:00:29,000
+Select a CSV file. The platform accepts any tabular dataset with numerical features.
+
+6
+00:00:29,000 --> 00:00:35,000
+The platform reports the number of samples and features. Missing values are automatically handled.
+
+7
+00:00:35,000 --> 00:00:43,000
+Step 2: Select a dimensionality reduction method. Three options are available: PCA, t-SNE, and UMAP.
+
+8
+00:00:43,000 --> 00:00:48,000
+Run the projection. For t-SNE, the perplexity parameter can be adjusted (default: 30).
+
+9
+00:00:48,000 --> 00:00:58,000
+The high-dimensional feature space is projected into an intuitive 2D visualization.
+
+10
+00:00:58,000 --> 00:01:08,000
+Hover over any point to inspect its feature values. This enables interactive data exploration.
+
+11
+00:01:08,000 --> 00:01:18,000
+Switch to PCA for a global linear projection that captures the dominant variance structure.
+
+12
+00:01:18,000 --> 00:01:28,000
+UMAP balances local and global topology, enabling scalable visualization of large datasets.
+
+13
+00:01:28,000 --> 00:01:36,000
+Export publication-quality images (300 DPI) for use in reports or manuscripts.
+
+14
+00:01:36,000 --> 00:01:41,000
+The Global Visualization module provides the foundational analytical canvas for all subsequent analyses.

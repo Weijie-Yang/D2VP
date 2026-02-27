@@ -1,0 +1,28 @@
+# Build artifacts
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+
+# PyInstaller
+*.manifest
+
+# Mock data generator (keep demo CSVs but not the script output cache)
+generate_mock_data.py
